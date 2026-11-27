@@ -108,6 +108,7 @@ Final Image Dataset
 Interactive 3D Digital Twin  
 ↓  
 Remote Real Estate Property Exploration
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/4eba986e-dd0c-4b60-9261-1fd16678326f" />
 
 ## Output
 
@@ -131,16 +132,15 @@ Expected feedback:
 - Capture the underrepresented side of the room.
 - Move towards the recommended viewpoint.
 
-
-
 ### Output 3 – Camera Pose and Spatial Coverage Visualization
 
 Displays estimated camera positions, orientations, and the sparse point cloud generated using COLMAP.
+<img width="1917" height="1078" alt="Screenshot 2026-09-19 123955" src="https://github.com/user-attachments/assets/3f4c728f-5232-43d5-a9be-e6db0dd0af1f" />
 
 ### Output 4 – Interactive 3D Digital Twin
 
 Displays the reconstructed residential property, allowing users to rotate, zoom, navigate, and explore the virtual environment.
-
+<img width="1917" height="1066" alt="Screenshot 2026-09-19 124013" src="https://github.com/user-attachments/assets/e9828f4d-ecc3-46de-9cd3-c365408e7a8a" />
 
 ### Performance Evaluation
 
