@@ -1,6 +1,4 @@
-## An Adaptive Capture Framework for Automated Real Estate Digital Twin Generation Using Multi-View Smartphone Images
-
-### Small Description
+# An Adaptive Capture Framework for Automated Real Estate Digital Twin Generation Using Multi-View Smartphone Images
 
 The project focuses on developing an intelligent smartphone-based framework that guides users in capturing high-quality images of residential properties and automatically generates interactive 3D digital twins. By analysing image quality, viewpoint overlap, and spatial coverage, the system identifies insufficiently captured regions and provides adaptive capture recommendations. The generated 3D models enable prospective buyers and tenants to explore properties remotely through immersive virtual walkthroughs, reducing dependency on conventional 2D property photographs and unnecessary physical visits.
 
